@@ -1,0 +1,100 @@
+/* ==========================================================
+   ABOUT SECTION – INFIRE
+   Background image + gradient left-to-right
+========================================================== */
+
+.about {
+  position: relative;
+  padding: clamp(4rem, 8vw, 6rem) 0;
+  overflow: hidden;
+  background: #07a1f0;
+}
+
+/* ✅ Ahora es 1 columna siempre (ya no hay visual) */
+.about__inner {
+  width: min(100% - 2rem, var(--container));
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+/* Opcional: limita el ancho del texto para que se vea premium */
+.about__content {
+  max-width: 72ch;
+}
+
+/* Desktop: sigue siendo 1 columna (override del media query anterior) */
+@media (min-width: 900px) {
+  .about {
+    /* ✅ Imagen + gradiente (izq → der) */
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(50, 185, 254, 0.95) 0%,
+        rgba(50, 185, 254, 0.88) 42%,
+        rgba(50, 185, 254, 0.2) 70%
+      ),
+      url("../../assets/images/about/mujer_realizando_espirometria_en_consultorio_infire.webp");
+
+    background-size: cover;
+    background-position: center right;
+    background-repeat: no-repeat;
+  }
+  .about__inner {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+}
+
+/* =========================================
+   TEXT CONTENT (lo tuyo queda igual)
+========================================= */
+
+.about__kicker {
+  font-size: 0.85rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--blue-600);
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.about__title {
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  line-height: 1.2;
+  margin-bottom: 1.25rem;
+  color: var(--blue-900);
+}
+
+.about__text {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 1.1rem;
+}
+
+.about__highlights {
+  margin-top: 1.5rem;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.about__item {
+  font-size: 0.95rem;
+  color: #333;
+  position: relative;
+  padding-left: 1.6rem;
+}
+
+.about__item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--blue-600);
+}

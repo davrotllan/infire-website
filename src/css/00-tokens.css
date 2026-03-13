@@ -1,0 +1,62 @@
+/* =========================
+   TOKENS (tus colores)
+========================= */
+:root {
+  /* Brand Blues */
+  --blue-50: #e6eef4;
+  --blue-100: #b1cbdb;
+  --blue-200: #8bb2ca;
+  --blue-300: #568fb2;
+  --blue-400: #3579a3;
+  --blue-500: #03588c;
+  --blue-600: #03507f;
+  --blue-700: #023e63;
+  --blue-800: #02304d;
+  --blue-900: #01253b;
+
+  /* Accent Yellow */
+  --yellow-50: #fdfae7;
+  --yellow-100: #f7f1b4;
+  --yellow-200: #f4ea8f;
+  --yellow-300: #eee05c;
+  --yellow-400: #ebda3d;
+  --yellow-500: #e6d10c;
+  --yellow-600: #d1be0b;
+  --yellow-700: #a39409;
+  --yellow-800: #7f7307;
+  --yellow-900: #615805;
+
+  /* Neutrals */
+  --neutro-50: #ffffff;
+  --neutro-100: #e6e6e6;
+  --neutro-200: #b0b0b0;
+  --neutro-300: #8a8a8a;
+  --neutro-400: #545454;
+  --neutro-500: #333333;
+  --neutro-600: #000000;
+
+  /* System */
+  --bg: var(--neutro-50);
+  --text: var(--blue-900);
+  --muted: color-mix(in srgb, var(--text) 70%, white 30%);
+  --border: color-mix(in srgb, var(--text) 14%, white 86%);
+
+  --primary: var(--blue-500);
+  --primary-contrast: var(--neutro-50);
+  --focus: var(--yellow-400);
+
+  --font-heading: "DM Serif Display", serif;
+  --font-body:
+    "Plus Jakarta Sans", system-ui, -apple-system, Segoe UI, Roboto, Arial,
+    sans-serif;
+
+  --container: 1280px;
+  --header-h: 72px;
+
+  --radius-1: 14px;
+  --shadow-1: 0 12px 30px rgba(0, 0, 0, 0.12);
+
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-1: 120ms;
+  --dur-2: 200ms;
+}

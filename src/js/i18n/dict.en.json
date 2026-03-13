@@ -1,0 +1,344 @@
+{
+  "header": {
+    "tagline": "Institute for Development and Innovation in Respiratory Physiology",
+    "menu": "Menu",
+    "whatsapp": "WhatsApp"
+  },
+  "nav": {
+    "services": "Services",
+    "tests": "Symptoms",
+    "courses": "Courses",
+    "products": "Products",
+    "contact": "Contact",
+    "cta": "Book an appointment"
+  },
+  "hero": {
+    "slide1": {
+      "badge": "INFIRE · Mexico City",
+      "title": "Breathe with confidence. Evaluate your lung health today.",
+      "text": "At INFIRE we perform reliable respiratory studies using advanced technology. Detect any alteration early and improve your quality of life. Located in Mexico City.",
+      "chip1": "Reliable results",
+      "chip2": "Pain-free",
+      "chip3": "Same-day service",
+      "ctaPrimary": "Book your test now",
+      "ctaSecondary": "View available studies"
+    },
+    "slide2": {
+      "badge": "Course · NIOSH · Mexico City",
+      "title": "Get certified in spirometry with international endorsement",
+      "text": "Master the technique with NIOSH endorsement. Theoretical and practical course taught by pulmonary function specialists.\nNext course: January 28, 29 and 31, 2026 · In-person in Mexico City",
+      "chip1": "Limited spots available",
+      "chip2": "Diploma with academic value",
+      "ctaPrimary": "Enroll now",
+      "ctaSecondary": "View course syllabus"
+    },
+    "slide3": {
+      "badge": "Symptoms · Early attention",
+      "title": "Do you get tired when climbing stairs or while sleeping? Don't ignore it.",
+      "text": "Fatigue, persistent cough or shortness of breath may be signs of a lung condition. At INFIRE, we perform clinical studies that help detect it early.",
+      "chip1": "Pain-free tests",
+      "ctaPrimary": "Assess your breathing now",
+      "ctaSecondary": "View all tests"
+    },
+    "slide4": {
+      "badge": "Specialized test · DLCO",
+      "title": "Is oxygen reaching your lungs properly? Find out with DLCO",
+      "text": "The DLCO test helps detect lung abnormalities before symptoms worsen. It is quick, non-invasive, and may change your diagnosis.",
+      "chip1": "Ideal for fatigue or dyspnea",
+      "chip2": "Non-invasive",
+      "ctaPrimary": "Request this test"
+    },
+    "slide5": {
+      "badge": "Direct contact",
+      "title": "Have questions? Message us on WhatsApp",
+      "text": "Schedule a test, request information about our courses or get a quote for medical equipment. Our team responds within minutes.",
+      "chip1": "Fast assistance",
+      "chip2": "No calls or forms required",
+      "ctaPrimary": "Send message now",
+      "ctaSecondary": "View location and hours"
+    }
+  },
+  "about": {
+    "kicker": "Respiratory lab · Pulmonary function · Mexico City",
+    "title": "INFIRE: Specialists in respiratory health",
+    "text1": "We are a clinical laboratory specialized in pulmonary function...",
+    "text2": "We serve patients, physicians, and companies with a precise, human, and certified approach.",
+    "highlights": [
+      "Pulmonary function testing",
+      "Professional care in Mexico City",
+      "A human, certified approach"
+    ]
+  },
+  "symptoms": {
+    "kicker": "Fatigue · Cough · Chest tightness · Breathing during sleep",
+    "title": "Noticing something different when breathing? Don’t ignore it.",
+    "lead": "Many lung conditions start with mild signs. If you experience any of these symptoms, a clinical test can help you understand what’s happening.",
+    "cards": [
+      {
+        "title": "Fatigue when climbing stairs",
+        "text": "Getting tired with minimal effort may indicate a respiratory issue that needs evaluation."
+      },
+      {
+        "title": "Frequent cough without clear cause",
+        "text": "A persistent cough may be a sign of asthma, bronchitis, or COPD. It’s best to rule it out early."
+      },
+      {
+        "title": "Difficulty breathing during sleep",
+        "text": "Snoring or waking up short of breath may be signs of sleep apnea or another pulmonary disorder."
+      },
+      {
+        "title": "Chest tightness sensation",
+        "text": "That uncomfortable pressure while breathing may signal inflammation or insufficient oxygen exchange."
+      }
+    ],
+    "cta": "Request a respiratory test",
+    "ctaNote": "Pain-free · Professional care"
+  },
+  "services": {
+    "kicker": "Respiratory function exam · Spirometry · DLCO · Mexico City",
+    "title": "Reliable, pain-free respiratory tests with fast results",
+    "lead": "At INFIRE, we provide specialized clinical tests to diagnose or monitor your lung health, using advanced technology and professional care.",
+    "cards": [
+      {
+        "title": "Spirometry (simple and post-bronchodilator)",
+        "text": "Measures your breathing capacity and helps detect asthma, COPD, and other lung conditions.",
+        "cta": "Request spirometry"
+      },
+      {
+        "title": "DLCO – Lung diffusion",
+        "text": "Checks whether oxygen transfers properly from the lungs to the blood. Key for conditions like fibrosis or emphysema.",
+        "cta": "Request DLCO test"
+      },
+      {
+        "title": "Respiratory Check-Up",
+        "text": "Helps you understand how your lungs are working and may prevent conditions before they appear.",
+        "cta": "Book your Check-Up"
+      },
+      {
+        "title": "Impulse oscillometry (adults and children)",
+        "text": "A non-invasive test for patients who can’t blow forcefully, such as children or older adults.",
+        "cta": "Request oscillometry"
+      },
+      {
+        "title": "Body plethysmography",
+        "text": "Measures lung volumes with maximum precision. Requires a closed cabin. Ideal for complex diagnoses.",
+        "cta": "Request plethysmography"
+      },
+      {
+        "title": "Sleep Study (respiratory polygraphy)",
+        "text": "Evaluates your breathing while you sleep and detects sleep apnea, severe snoring, and nighttime breathing pauses.",
+        "cta": "Request a sleep study"
+      }
+    ],
+    "footerCta": "View all available studies"
+  },
+  "training": {
+    "kicker": "Spirometry course · NIOSH certification · Lung function",
+    "title": "Specialized training in lung function",
+    "lead": "At INFIRE, we train healthcare professionals in respiratory testing with a hands-on approach and academic support. Our courses are designed to improve diagnostic accuracy and patient safety.",
+    "featured": {
+      "badge": "Featured course",
+      "title": "Spirometry Course with NIOSH certification",
+      "text": "Learn how to perform and interpret spirometry correctly under international standards. A theory-and-practice course with real cases and specialized supervision.",
+      "checks": [
+        "International recognition",
+        "Certificate with professional value",
+        "Limited seats"
+      ],
+      "programCta": "View full program",
+      "pills": ["Real clinical focus", "Academic support"]
+    },
+    "benefits": {
+      "title": "Key benefits",
+      "chips": [
+        "Small groups",
+        "Updated current standards",
+        "Downloadable materials",
+        "Real clinical focus"
+      ]
+    },
+    "ctaWhatsapp": "Request info on WhatsApp"
+  },
+  "products": {
+    "kicker": "Respiratory products · Medical equipment · Therapy · Diagnosis",
+    "title": "Certified respiratory equipment ready for delivery",
+    "lead": "At INFIRE, we provide reliable medical equipment for respiratory diagnosis and treatment. We serve both patients and healthcare professionals.",
+    "cards": [
+      {
+        "title": "Oxygen concentrator",
+        "text": "Equipment for continuous oxygen supply at home or in clinical settings. Indicated for patients with respiratory insufficiency.",
+        "bullets": [
+          "Home or clinical use",
+          "Low energy consumption",
+          "Delivery and training included"
+        ],
+        "cta": "Request a quote"
+      },
+      {
+        "title": "CPAP – Sleep apnea therapy",
+        "text": "A device that keeps the airways open during the night. Ideal for patients with sleep apnea or severe snoring.",
+        "bullets": [
+          "Certified devices",
+          "Personalized guidance",
+          "Immediate delivery"
+        ],
+        "ctaPrimary": "Request a quote",
+        "ctaSecondary": "Download the data sheet"
+      },
+      {
+        "title": "Easy On-PC Spirometers",
+        "text": "Professional equipment to perform spirometry with high accuracy. Recommended for offices, clinics, and companies.",
+        "bullets": [
+          "Validated technology",
+          "Compatible with clinical systems",
+          "Technical support available"
+        ],
+        "ctaPrimary": "Request a quote",
+        "ctaSecondary": "Download the data sheet"
+      },
+      {
+        "title": "Sleep therapy masks",
+        "text": "Ergonomic accessories for CPAP and sleep apnea treatment. Different models according to breathing type.",
+        "bullets": [
+          "Comfortable fit",
+          "Different sizes",
+          "Guidance in selection"
+        ],
+        "ctaPrimary": "Check availability"
+      }
+    ],
+    "ctaAllStudies": "Explore all our studies"
+  },
+  "testimonials": {
+    "kicker": "Real results · Professional care · Trust",
+    "title": "Trust supported by real results",
+    "lead": "Patients and healthcare professionals trust INFIRE for the accuracy of our studies and the quality of our care.",
+    "cards": [
+      {
+        "quote": "“Congratulations to the entire team for their professionalism and kindness. For the personalized care given to every patient.”"
+      },
+      {
+        "quote": "“The technician was very kind and explained each part of the process. That is greatly appreciated.”"
+      },
+      {
+        "quote": "“The NIOSH certification course was practical and up to date. I now perform and interpret spirometry with greater clinical confidence.”"
+      },
+      {
+        "quote": "“I liked the care, the service, and the impeccable facilities. The staff and testing instruments were very professional and reliable. Highly recommended.”"
+      },
+      {
+        "quote": "“Excellent service and care from all the doctors and staff involved in the process.”"
+      },
+      {
+        "quote": "“Congratulations on providing a service of high human quality and professional responsibility, which makes patients feel calm and confident.”"
+      }
+    ]
+  },
+  "finalcta": {
+    "title": "Take the next step for your respiratory health",
+    "lead": "At INFIRE we are ready to support you. Whether you need a clinical study or professional training, you can start here.",
+    "paths": {
+      "patient": {
+        "title": "I am a patient",
+        "text": "Are you experiencing symptoms or need a respiratory study?",
+        "bullets": [
+          "Spirometry",
+          "DLCO test",
+          "Comprehensive functional evaluation"
+        ],
+        "cta": "Book a study now"
+      },
+      "pro": {
+        "title": "I am a healthcare professional",
+        "text": "Do you want to receive training or acquire specialized equipment?",
+        "bullets": [
+          "NIOSH certification course",
+          "Easy On-PC spirometers",
+          "Sleep therapy equipment"
+        ],
+        "cta": "View courses"
+      }
+    }
+  },
+  "contactMini": {
+    "kicker": "Direct contact · Location · Fast response",
+    "title": "Contact us and visit INFIRE",
+    "lead": "Schedule, request a quote, or ask for guidance. We assist you via WhatsApp, phone call, or social media.",
+    "cards": {
+      "whatsapp": {
+        "title": "Direct WhatsApp",
+        "text": "Fast response to schedule, request a quote, or answer questions."
+      },
+      "phones": {
+        "title": "Call us",
+        "text": "If you prefer a phone call, these lines are available."
+      },
+      "social": {
+        "title": "Social media",
+        "text": "Updates, content, and contact via message."
+      },
+      "location": {
+        "title": "Location",
+        "text": "Zitácuaro No 22, Hipódromo Condesa Cuauhtémoc Borough, 06170, Mexico City",
+        "cta": "Open in Google Maps"
+      }
+    }
+  },
+  "footer": {
+    "brand": {
+      "title": "INFIRE – Institute for Development and Innovation in Respiratory Physiology",
+      "desc": "Specialized respiratory function lab and medical training in Mexico City. We provide spirometry, DLCO, complete respiratory function testing, and NIOSH-certified training."
+    },
+    "groups": {
+      "services": {
+        "title": "Clinical services",
+        "links": {
+          "spiro": "Spirometry in Mexico City",
+          "dlco": "DLCO (lung diffusion)",
+          "functional": "Respiratory function test",
+          "oscillometry": "Impulse oscillometry",
+          "plethysmography": "Lung plethysmography"
+        }
+      },
+      "training": {
+        "title": "Courses & training",
+        "links": {
+          "course": "Spirometry course",
+          "niosh": "NIOSH certification",
+          "calendar": "Course calendar",
+          "download": "Download syllabus"
+        }
+      },
+      "products": {
+        "title": "Products & equipment",
+        "links": {
+          "cpap": "CPAP for sleep apnea",
+          "easy": "Easy On-PC spirometers",
+          "masks": "Therapy masks",
+          "oxygen": "Oxygen concentrators"
+        }
+      },
+      "contact": {
+        "title": "Contact",
+        "items": {
+          "city": "Mexico City",
+          "whatsapp": "Direct WhatsApp",
+          "email": "Email",
+          "phone": "Phone",
+          "maps": "Open in Google Maps"
+        }
+      },
+      "resources": {
+        "title": "Helpful resources",
+        "links": {
+          "faq": "FAQ",
+          "privacy": "Privacy notice",
+          "cookies": "Cookie policy",
+          "alumnos": "Certified students",
+          "blog": "Blog / Educational articles"
+        }
+      }
+    },
+    "copy": "© 2026 INFIRE. All rights reserved."
+  }
+}

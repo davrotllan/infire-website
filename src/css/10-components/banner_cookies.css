@@ -1,0 +1,100 @@
+/* ===============================
+   COOKIE BANNER
+================================= */
+
+.cookie {
+  position: fixed;
+  inset: auto 0 0 0;
+  z-index: 9999;
+  padding: 1rem;
+  display: grid;
+  justify-content: center;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition:
+    opacity 240ms ease,
+    transform 240ms ease;
+}
+
+.cookie.cookie--open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.cookie__inner {
+  width: min(980px, 100%);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--bg);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+  padding: 1rem 1.15rem;
+
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.cookie__text {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.cookie__link {
+  color: var(--primary);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.cookie__link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.cookie__actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+/* Botones (respetando tus clases) */
+.btn--primary_a {
+  width: 100%;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 0.65rem 1.05rem;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.btn--ghost_r {
+  width: 100%;
+  background: transparent;
+  color: var(--primary);
+  border: 1px solid var(--primary);
+  padding: 0.65rem 1.05rem;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.btn--primary_a:hover,
+.btn--ghost_r:hover {
+  transform: translateY(-1px);
+}
+
+@media (min-width: 768px) {
+  .cookie__inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+}

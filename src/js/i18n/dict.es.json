@@ -1,0 +1,340 @@
+{
+  "header": {
+    "tagline": "Instituto de Desarrollo e Innovación en Fisiología Respiratoria",
+    "menu": "Menú",
+    "whatsapp": "WhatsApp"
+  },
+  "nav": {
+    "services": "Servicios",
+    "tests": "Síntomas",
+    "courses": "Cursos",
+    "products": "Productos",
+    "contact": "Contacto",
+    "cta": "Agendar cita"
+  },
+  "hero": {
+    "slide1": {
+      "badge": "INFIRE · CDMX",
+      "title": "Respira con tranquilidad. Evalúa tu salud pulmonar hoy.",
+      "text": "En INFIRE realizamos estudios respiratorios confiables con tecnología avanzada. Detecta a tiempo cualquier alteración y mejora tu calidad de vida. Estamos en CDMX.",
+      "chip1": "Resultados confiables",
+      "chip2": "Sin dolor",
+      "chip3": "Atención el mismo día",
+      "ctaPrimary": "Agenda tu prueba ahora",
+      "ctaSecondary": "Ver estudios disponibles"
+    },
+    "slide2": {
+      "badge": "Curso · NIOSH · CDMX",
+      "title": "Certifícate en espirometría con aval internacional",
+      "text": "Domina la técnica con respaldo NIOSH. Curso teórico-práctico impartido por especialistas en función pulmonar.\nPróximo curso: 28, 29 y 31 de enero 2026 · Presencial en CDMX",
+      "chip1": "Cupos limitados",
+      "chip2": "Diploma con valor curricular",
+      "ctaPrimary": "Inscríbete ahora",
+      "ctaSecondary": "Ver programa del curso"
+    },
+    "slide3": {
+      "badge": "Síntomas · Atención oportuna",
+      "title": "¿Te cansas al subir escaleras o al dormir? No lo ignores.",
+      "text": "Fatiga, tos persistente o dificultad para respirar pueden ser signos de un problema pulmonar. En INFIRE realizamos estudios clínicos que te ayudan a detectarlo a tiempo.",
+      "chip1": "Pruebas sin dolor",
+      "ctaPrimary": "Evalúa tu respiración ahora",
+      "ctaSecondary": "Ver todas las pruebas"
+    },
+    "slide4": {
+      "badge": "Estudio especializado · DLCO",
+      "title": "¿Tu oxígeno llega bien a tus pulmones? Descúbrelo con DLCO",
+      "text": "La prueba DLCO permite detectar alteraciones pulmonares antes de que los síntomas empeoren. Es rápida, no invasiva y puede cambiar tu diagnóstico.",
+      "chip1": "Ideal para fatiga o disnea",
+      "chip2": "No invasiva",
+      "ctaPrimary": "Solicita este estudio"
+    },
+    "slide5": {
+      "badge": "Contacto directo",
+      "title": "¿Tienes dudas? Escríbenos por WhatsApp",
+      "text": "Agenda una prueba, pide información sobre nuestros cursos o cotiza equipos médicos. Nuestro equipo te responde en minutos.",
+      "chip1": "Atención rápida",
+      "chip2": "Sin llamadas ni formularios",
+      "ctaPrimary": "Enviar mensaje ahora",
+      "ctaSecondary": "Ver ubicación y horarios"
+    }
+  },
+  "about": {
+    "kicker": "Laboratorio respiratorio · Función pulmonar · CDMX",
+    "title": "INFIRE: Especialistas en salud respiratoria",
+    "text1": "Somos un laboratorio clínico especializado en función pulmonar...",
+    "text2": "Atendemos a pacientes, médicos y empresas con un enfoque preciso, humano y certificado.",
+    "highlights": [
+      "Pruebas de función pulmonar",
+      "Atención profesional en CDMX",
+      "Enfoque humano y certificado"
+    ]
+  },
+  "symptoms": {
+    "kicker": "Fatiga · Tos · Opresión · Respirar al dormir",
+    "title": "¿Notas algo diferente al respirar? No lo dejes pasar.",
+    "lead": "Muchos problemas pulmonares comienzan con señales leves. Si presentas alguno de estos síntomas, una prueba clínica puede ayudarte a entender qué está pasando.",
+    "cards": [
+      {
+        "title": "Fatiga al subir escaleras",
+        "text": "El cansancio al hacer esfuerzos mínimos puede indicar un problema respiratorio que necesita evaluación."
+      },
+      {
+        "title": "Tos frecuente sin causa aparente",
+        "text": "Una tos persistente puede ser síntoma de asma, bronquitis o EPOC. Es mejor descartar a tiempo."
+      },
+      {
+        "title": "Dificultad para respirar al dormir",
+        "text": "Roncar o despertar sin aire podrían ser signos de apnea del sueño u otro trastorno pulmonar."
+      },
+      {
+        "title": "Sensación de opresión en el pecho",
+        "text": "Esa presión molesta al respirar podría ser señal de inflamación o falta de oxígeno adecuada."
+      }
+    ],
+    "cta": "Solicita una prueba respiratoria",
+    "ctaNote": "Sin dolor · Atención profesional"
+  },
+  "services": {
+    "kicker": "Examen funcional respiratorio · Espirometría · DLCO · CDMX",
+    "title": "Estudios respiratorios confiables, sin dolor y con resultados rápidos",
+    "lead": "En INFIRE realizamos pruebas clínicas especializadas para diagnosticar o monitorear tu salud pulmonar. Con tecnología avanzada y atención profesional.",
+    "cards": [
+      {
+        "title": "Espirometría simple y con broncodilatador",
+        "text": "Mide tu capacidad respiratoria y ayuda a detectar asma, EPOC u otras enfermedades pulmonares.",
+        "cta": "Solicitar espirometría"
+      },
+      {
+        "title": "DLCO – Difusión pulmonar",
+        "text": "Evalúa si el oxígeno pasa correctamente de los pulmones a la sangre. Clave en enfermedades como fibrosis o enfisema.",
+        "cta": "Solicitar prueba DLCO"
+      },
+      {
+        "title": "Check-Up Respiratorio",
+        "text": "Te permite conocer cómo están tus pulmones y cómo estás respirando realmente y puede ayudarte a prevenir enfermedades antes de que aparezcan.",
+        "cta": "Agenda tu Check-Up"
+      },
+      {
+        "title": "Oscilometría de impulso (adultos y niños)",
+        "text": "Estudio no invasivo para pacientes que no pueden soplar fuerte, como niños o adultos mayores.",
+        "cta": "Solicitar oscilometría"
+      },
+      {
+        "title": "Pletismografía pulmonar",
+        "text": "Mide volúmenes pulmonares con máxima precisión. Requiere cabina cerrada. Ideal para diagnósticos complejos.",
+        "cta": "Solicitar pletismografía"
+      },
+      {
+        "title": "Estudio de Sueño (Poligrafía respiratoria)",
+        "text": "Evalúa tu respiración mientras duermes y detecta apnea del sueño, ronquidos severos y pausas respiratorias nocturnas.",
+        "cta": "Solicitar estudio de sueño"
+      }
+    ],
+    "footerCta": "Ver todos los estudios disponibles"
+  },
+  "training": {
+    "kicker": "Curso de espirometría · Certificación NIOSH · Función pulmonar",
+    "title": "Formación especializada en función pulmonar",
+    "lead": "En INFIRE capacitamos a profesionales de la salud en pruebas respiratorias con enfoque práctico y respaldo académico. Nuestros cursos están diseñados para mejorar la precisión diagnóstica y la seguridad del paciente.",
+    "featured": {
+      "badge": "Curso destacado",
+      "title": "Curso de Espirometría con certificación NIOSH",
+      "text": "Aprende a realizar e interpretar espirometrías correctamente bajo estándares internacionales. Curso teórico-práctico con casos reales y supervisión especializada.",
+      "checks": [
+        "Aval internacional",
+        "Diploma con valor curricular",
+        "Cupo limitado"
+      ],
+      "programCta": "Ver programa completo",
+      "pills": ["Enfoque clínico real", "Respaldo académico"]
+    },
+    "benefits": {
+      "title": "Beneficios diferenciales",
+      "chips": [
+        "Grupos reducidos",
+        "Actualización en normativa vigente",
+        "Material descargable",
+        "Enfoque clínico real"
+      ]
+    },
+    "ctaWhatsapp": "Solicitar información por WhatsApp"
+  },
+  "products": {
+    "kicker": "Productos respiratorios · Equipos médicos · Terapia · Diagnóstico",
+    "title": "Equipos respiratorios certificados y listos para entrega",
+    "lead": "En INFIRE ofrecemos equipos médicos confiables para diagnóstico y tratamiento respiratorio. Atendemos tanto a pacientes como a profesionales de la salud.",
+    "cards": [
+      {
+        "title": "Concentrador de oxígeno",
+        "text": "Equipo para suministro continuo de oxígeno en casa o clínica. Indicado para pacientes con insuficiencia respiratoria.",
+        "bullets": [
+          "Uso doméstico o clínico",
+          "Bajo consumo energético",
+          "Entrega y capacitación incluida"
+        ],
+        "cta": "Cotizar concentrador"
+      },
+      {
+        "title": "CPAP – Terapia para apnea del sueño",
+        "text": "Dispositivo que mantiene abiertas las vías respiratorias durante la noche. Ideal para pacientes con apnea del sueño o ronquidos severos.",
+        "bullets": [
+          "Equipos certificados",
+          "Asesoría personalizada",
+          "Entrega inmediata"
+        ],
+        "ctaPrimary": "Cotizar CPAP",
+        "ctaSecondary": "Descargar ficha técnica"
+      },
+      {
+        "title": "Espirómetros Easy On-PC",
+        "text": "Equipo profesional para realizar espirometrías con alta precisión. Recomendado para consultorios, clínicas y empresas.",
+        "bullets": [
+          "Tecnología validada",
+          "Compatible con sistemas clínicos",
+          "Soporte técnico disponible"
+        ],
+        "ctaPrimary": "Cotizar espirómetro",
+        "ctaSecondary": "Descargar ficha técnica"
+      },
+      {
+        "title": "Mascarillas para terapia de sueño",
+        "text": "Accesorios ergonómicos para CPAP y tratamiento de apnea. Diferentes modelos según tipo de respiración.",
+        "bullets": [
+          "Ajuste cómodo",
+          "Diferentes tallas",
+          "Asesoría en elección"
+        ],
+        "ctaPrimary": "Consultar disponibilidad"
+      }
+    ],
+    "ctaAllStudies": "Conoce todos nuestros estudios"
+  },
+  "testimonials": {
+    "kicker": "Resultados reales · Atención profesional · Confianza",
+    "title": "Confianza respaldada por resultados reales",
+    "lead": "Pacientes y profesionales confían en INFIRE por la precisión de nuestros estudios y la calidad de nuestra atención.",
+    "cards": [
+      {
+        "quote": "“Felicitar a todo el equipo por su profesionalismo y amabilidad. Por el cuidado personalizado a cada paciente.”"
+      },
+      {
+        "quote": "“El técnico fue muy amable y explicó cada uno de los procesos, eso se agradece muchísimo”"
+      },
+      {
+        "quote": "“El curso de certificación NIOSH fue práctico y actualizado. Ahora realizo e interpreto espirometrías con mayor seguridad clínica.”"
+      },
+      {
+        "quote": "“Me gustó la atención, el servicio y el lugar impecable, muy profesional el personal y los instrumentos para pruebas, muy confiable. Altamente recomendable.”"
+      },
+      {
+        "quote": "“Excelente servicio y atención por parte de todos los doctores y colaboradores implicados en el proceso.”"
+      },
+      {
+        "quote": "“Felicidades por brindar un servicio de alta calidad humana y responsabilidad profesional, lo cual hace sentir al paciente con tranquilidad y confianza.”"
+      }
+    ]
+  },
+  "finalcta": {
+    "title": "Da el siguiente paso por tu salud respiratoria",
+    "lead": "En INFIRE estamos listos para apoyarte. Ya sea que necesites un estudio clínico o capacitación profesional, aquí puedes comenzar.",
+    "paths": {
+      "patient": {
+        "title": "Soy paciente",
+        "text": "¿Presentas síntomas o necesitas un estudio respiratorio?",
+        "bullets": ["Espirometría", "DLCO", "Evaluación funcional completa"],
+        "cta": "Agendar estudio ahora"
+      },
+      "pro": {
+        "title": "Soy profesional de la salud",
+        "text": "¿Quieres capacitarte o adquirir equipo especializado?",
+        "bullets": [
+          "Curso con certificación NIOSH",
+          "Espirómetros Easy On-PC",
+          "Equipos para terapia de sueño"
+        ],
+        "cta": "Ver cursos"
+      }
+    }
+  },
+  "contactMini": {
+    "kicker": "Contacto directo · Ubicación · Respuesta rápida",
+    "title": "Contáctanos y visita INFIRE",
+    "lead": "Agenda, cotiza o pide orientación. Te atendemos por WhatsApp, llamada o redes sociales.",
+    "cards": {
+      "whatsapp": {
+        "title": "WhatsApp directo",
+        "text": "Respuesta rápida para agendar, cotizar o resolver dudas."
+      },
+      "phones": {
+        "title": "Llámanos",
+        "text": "Si prefieres hablar por teléfono, aquí están las líneas disponibles."
+      },
+      "social": {
+        "title": "Redes sociales",
+        "text": "Contenido, avisos y contacto por mensaje."
+      },
+      "location": {
+        "title": "Ubicación",
+        "text": "Zitácuaro No 22, Col. Hipódromo Condesa Alcaldía Cuauhtémoc, C.P. 06170, CDMX",
+        "cta": "Ver en Google Maps"
+      }
+    }
+  },
+  "footer": {
+    "brand": {
+      "title": "INFIRE – Instituto de Desarrollo e Innovación en Fisiología Respiratoria",
+      "desc": "Laboratorio especializado en función pulmonar y formación médica en CDMX. Realizamos espirometría, DLCO, examen funcional respiratorio y capacitación con certificación NIOSH."
+    },
+    "groups": {
+      "services": {
+        "title": "Servicios clínicos",
+        "links": {
+          "spiro": "Espirometría en CDMX",
+          "dlco": "DLCO (Difusión pulmonar)",
+          "functional": "Examen funcional respiratorio",
+          "oscillometry": "Oscilometría de impulso",
+          "plethysmography": "Pletismografía pulmonar"
+        }
+      },
+      "training": {
+        "title": "Cursos y formación",
+        "links": {
+          "course": "Curso de Espirometría",
+          "niosh": "Certificación NIOSH",
+          "calendar": "Calendario de cursos",
+          "download": "Descargar temario"
+        }
+      },
+      "products": {
+        "title": "Productos y equipos",
+        "links": {
+          "cpap": "CPAP para apnea del sueño",
+          "easy": "Espirómetros Easy On-PC",
+          "masks": "Mascarillas para terapia",
+          "oxygen": "Concentradores de oxígeno"
+        }
+      },
+      "contact": {
+        "title": "Contacto",
+        "items": {
+          "city": "CDMX",
+          "whatsapp": "WhatsApp directo",
+          "email": "Correo electrónico",
+          "phone": "Teléfono",
+          "maps": "Ver ubicación en Google Maps"
+        }
+      },
+      "resources": {
+        "title": "Recursos útiles",
+        "links": {
+          "faq": "Preguntas frecuentes",
+          "privacy": "Aviso de privacidad",
+          "cookies": "Política de cookies",
+          "alumnos": "Alumnos certificados",
+          "blog": "Blog / Artículos educativos"
+        }
+      }
+    },
+    "copy": "© 2026 INFIRE. Todos los derechos reservados."
+  }
+}

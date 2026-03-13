@@ -1,0 +1,282 @@
+/* =========================
+   HERO (Swiper Fullscreen)
+========================= */
+.hero {
+  position: relative;
+  min-height: 100vh;
+}
+
+#hero-sentinel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.hero__swiper {
+  width: 100%;
+  height: 100vh;
+}
+
+.hero__slide {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--blue-500);
+}
+
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Overlay "inteligente": foco en zona de lectura */
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      1200px 800px at 18% 45%,
+      rgba(1, 37, 59, 0.82) 0%,
+      rgba(1, 37, 59, 0.55) 55%,
+      rgba(1, 37, 59, 0.28) 100%
+    ),
+    linear-gradient(
+      90deg,
+      rgba(1, 37, 59, 0.72) 0%,
+      rgba(1, 37, 59, 0.35) 60%,
+      rgba(1, 37, 59, 0) 100%
+    );
+}
+
+/* Contenedor interno */
+.hero__inner {
+  position: relative;
+  z-index: 2;
+  width: min(100% - 2rem, var(--container));
+  margin-inline: auto;
+  height: 100%;
+  padding-top: calc(var(--header-h) + 1.25rem);
+  padding-bottom: 4rem;
+
+  display: grid;
+  align-items: center;
+}
+
+/* Columna de contenido */
+.hero__content {
+  color: var(--neutro-50);
+  max-width: 62ch;
+  display: grid;
+  gap: 0.9rem;
+}
+
+/* Badge */
+.hero__badge {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  padding: 0.45rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--neutro-50) 28%, transparent);
+  background: color-mix(in srgb, rgba(1, 37, 59, 0.25) 70%, transparent);
+  backdrop-filter: blur(8px);
+
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: clamp(0.72rem, 1.2vw, 0.85rem);
+  color: color-mix(in srgb, var(--neutro-50) 90%, transparent);
+  margin: 0;
+}
+
+.hero__title {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  margin: 0;
+  line-height: 1.02;
+  letter-spacing: 0.2px;
+  font-size: clamp(2.05rem, 6vw, 4.4rem);
+  max-width: 20ch;
+}
+
+.hero__text {
+  margin: 0;
+  font-size: clamp(1rem, 2.15vw, 1.25rem);
+  line-height: 1.5;
+  color: color-mix(in srgb, var(--neutro-50) 88%, transparent);
+}
+
+/* Chips */
+.hero__chips {
+  list-style: none;
+  margin: 0.1rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.hero__chip {
+  padding: 0.45rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--neutro-50) 22%, transparent);
+  background: color-mix(in srgb, rgba(0, 0, 0, 0) 70%, transparent);
+  font-weight: 700;
+  font-size: clamp(0.85rem, 1.3vw, 0.95rem);
+  color: color-mix(in srgb, var(--neutro-50) 92%, transparent);
+}
+
+/* CTAs */
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.15rem;
+}
+
+.hero__btn {
+  transition: all 0.2s ease-in;
+  color: var(--blue-900);
+  padding: 0.7em 1.7em;
+  cursor: pointer;
+  font-size: 0.87rem;
+  border-radius: 0.5em;
+  background: var(--yellow-500);
+  text-align: center;
+  border: 2px solid var(--yellow-500);
+  display: block;
+  width: 100%;
+}
+
+.hero__btn:hover {
+  color: var(--yellow-500);
+  background: transparent;
+  border: 2px solid var(--yellow-500);
+}
+
+.hero__btn-secondary {
+  transition: all 0.2s ease-in;
+  padding: 0.7em 1.7em;
+  cursor: pointer;
+  font-size: 0.87rem;
+  border-radius: 0.5em;
+  text-align: center;
+
+  border: 2px solid var(--blue-300);
+  color: var(--neutro-50);
+  background: var(--blue-300);
+  width: 100%;
+}
+
+.hero__btn-secondary:hover {
+  color: var(--neutro-50);
+  background: transparent;
+  border-color: var(--neutro-50);
+}
+
+/* UI bottom */
+.hero__ui {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 1.1rem;
+  z-index: 3;
+  width: min(100% - 2rem, var(--container));
+  margin-inline: auto;
+
+  display: grid;
+  gap: 0.65rem;
+}
+
+/* Progress bar */
+.hero__progress {
+  height: 4px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--neutro-50) 18%, transparent);
+  overflow: hidden;
+}
+
+.hero__progress-bar {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: var(--yellow-400);
+  border-radius: 999px;
+  transition: width 0.2s linear;
+}
+
+/* Pagination dots */
+.hero__pagination {
+  position: static;
+}
+.hero .swiper-pagination-bullet {
+  width: 9px;
+  height: 9px;
+  opacity: 0.55;
+  background: var(--neutro-50);
+}
+.hero .swiper-pagination-bullet-active {
+  opacity: 1;
+  background: var(--yellow-400);
+}
+
+/* Arrows only desktop */
+.hero__nav {
+  display: none;
+  z-index: 3;
+}
+
+@media (min-width: 768px) {
+  .hero__btn,
+  .hero__btn-secondary {
+    width: auto;
+  }
+}
+
+@media (min-width: 900px) {
+  .hero__content {
+    max-width: 58ch;
+  }
+
+  .hero__nav {
+    display: inline-flex;
+    width: 44px;
+    height: 44px;
+    border-radius: 999px;
+    border: 1px solid color-mix(in srgb, var(--neutro-50) 35%, transparent);
+    background: color-mix(in srgb, rgba(1, 37, 59, 0.25) 70%, transparent);
+    backdrop-filter: blur(8px);
+    transition:
+      transform var(--dur-1) var(--ease),
+      background var(--dur-2) var(--ease);
+  }
+  .hero__nav:hover {
+    transform: translateY(-1px);
+  }
+  .hero__nav:active {
+    transform: translateY(0);
+  }
+}
+
+/* Extra small phones: compacta un poco */
+@media (max-width: 360px) {
+  .hero__actions {
+    gap: 0.5rem;
+  }
+  .hero__chip {
+    font-size: 0.82rem;
+  }
+}
+
+.hero__nav--prev,
+.hero__nav--next {
+  border: none;
+  background: none;
+  backdrop-filter: none;
+}

@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Bloqueo opcional de carpetas internas si existieran
+Disallow: /admin/
+Disallow: /private/
+
+# Ubicación del sitemap
+Sitemap: https://infire.mx/sitemap.xml
+
+

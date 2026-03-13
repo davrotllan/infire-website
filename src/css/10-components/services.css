@@ -1,0 +1,283 @@
+/* =========================
+   SERVICES (clean vertical cards)
+   - Imagen arriba (no fondo)
+   - Texto abajo en bloque claro
+   - Hover: scale suave en imagen
+   - Micro parallax sutil (desktop)
+========================= */
+.services {
+  padding: clamp(3.5rem, 8vw, 6rem) 0;
+  background: var(--bg);
+}
+
+.services__inner {
+  width: min(100% - 2rem, var(--container));
+  margin-inline: auto;
+  display: grid;
+  gap: 1.75rem;
+}
+
+.services__header {
+  display: grid;
+  gap: 0.85rem;
+  max-width: 78ch;
+}
+
+.services__kicker {
+  margin: 0;
+  width: fit-content;
+  padding: 0.45rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, var(--blue-50) 55%, white 45%);
+
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: clamp(0.72rem, 1.2vw, 0.85rem);
+  color: color-mix(in srgb, var(--text) 78%, white 22%);
+}
+
+.services__title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: 0.2px;
+  font-size: clamp(1.7rem, 3.8vw, 2.55rem);
+}
+
+.services__lead {
+  margin: 0;
+  font-size: clamp(1rem, 2vw, 1.125rem);
+  line-height: 1.6;
+  color: color-mix(in srgb, var(--text) 86%, white 14%);
+}
+
+/* Grid */
+.services__grid {
+  display: grid;
+  gap: 1rem;
+}
+
+/* =========================
+   CARD BASE (vertical clean)
+========================= */
+.services__card {
+  position: relative;
+  overflow: hidden;
+  border-radius: calc(var(--radius-1) + 6px);
+  border: 1px solid var(--border);
+  background: var(--neutro-50);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.08);
+
+  display: flex;
+  flex-direction: column;
+
+  transition:
+    transform var(--dur-1) var(--ease),
+    box-shadow var(--dur-2) var(--ease),
+    border-color var(--dur-2) var(--ease);
+}
+
+.services__card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 22px 40px rgba(0, 0, 0, 0.12);
+  border-color: color-mix(in srgb, var(--blue-600) 22%, var(--border) 78%);
+}
+
+/* =========================
+   MEDIA (imagen arriba)
+========================= */
+.services__media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--blue-50) 65%, white 35%);
+}
+
+/* Micro parallax hook */
+.services__card {
+  --parallax: 0px; /* JS escribe aquí */
+}
+
+.services__img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+
+  transform: translateY(var(--parallax)) scale(1.02);
+  transition: transform 900ms var(--ease);
+  will-change: transform;
+}
+
+.services__card:hover .services__img {
+  transform: translateY(var(--parallax)) scale(1.06);
+}
+
+/* Ya no se usan overlays */
+.services__overlay {
+  display: none !important;
+}
+
+/* =========================
+   CONTENT (texto abajo)
+========================= */
+.services__content {
+  margin-top: auto;
+  padding: 1.35rem 1.35rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+
+  color: var(--text);
+}
+
+.services__card-title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: clamp(1.5rem, 2.6vw, 1.55rem);
+  line-height: 1.2;
+  letter-spacing: 0.1px;
+  color: var(--blue-900);
+}
+
+.services__card-text {
+  margin: 0;
+  color: color-mix(in srgb, var(--text) 86%, white 14%);
+  line-height: 1.6;
+  font-size: 1rem;
+  max-width: 62ch;
+}
+
+/* Meta (si lo usas) */
+.services__meta {
+  margin-top: 0.15rem;
+}
+
+.services__price {
+  margin: 0;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.5rem;
+
+  padding: 0.45rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, var(--blue-50) 55%, white 45%);
+}
+
+.services__price-label {
+  font-weight: 900;
+  font-size: 0.78rem;
+  color: color-mix(in srgb, var(--text) 70%, white 30%);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.services__price-value {
+  font-weight: 900;
+  letter-spacing: 0.2px;
+  color: var(--blue-900);
+}
+
+/* Actions */
+.services__actions {
+  margin-top: 0.35rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Primary button refinement */
+.services__btn {
+  transition: all 0.2s ease-in;
+  color: var(--neutro-50);
+  padding: 0.7em 1.7em;
+  cursor: pointer;
+  font-size: 0.87rem;
+  border-radius: 0.5em;
+  background: var(--blue-600);
+  text-align: center;
+  border: 2px solid var(--blue-600);
+}
+
+.services__btn:hover {
+  color: var(--blue-600);
+  background: transparent;
+  border: 2px solid var(--blue-600);
+}
+
+/* Footer CTA */
+.services__footer {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.services__btn-all {
+  transition: all 0.2s ease-in;
+  color: var(--blue-900);
+  padding: 0.7em 1.7em;
+  cursor: pointer;
+  font-size: 0.87rem;
+  border-radius: 0.5em;
+  background: var(--yellow-500);
+  text-align: center;
+  border: 2px solid var(--yellow-500);
+}
+
+.services__btn-all:hover {
+  color: var(--yellow-500);
+  background: transparent;
+  border: 2px solid var(--yellow-500);
+}
+
+.services__btn-all i {
+  font-size: 1.2rem;
+}
+
+/* Responsive: 1 → 2 columns */
+@media (min-width: 760px) {
+  .services__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.1rem;
+  }
+}
+
+/* Desktop: 3 columns (mejor densidad visual) */
+@media (min-width: 1100px) {
+  .services__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .services__img,
+  .services__card {
+    transition: none;
+  }
+  .services__card:hover .services__img {
+    transform: translateY(0) scale(1.02);
+  }
+}
+
+/* =========================
+   Micro Parallax (subtle)
+   - Solo aplica si tu JS escribe --parallax
+========================= */
+@media (prefers-reduced-motion: no-preference) {
+  @media (min-width: 900px) {
+    .services__img {
+      transform: translateY(var(--parallax)) scale(1.02);
+    }
+
+    .services__card:hover .services__img {
+      transform: translateY(var(--parallax)) scale(1.06);
+    }
+  }
+}

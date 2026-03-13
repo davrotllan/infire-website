@@ -1,0 +1,12 @@
+/* =========================
+   RESET MINIMAL + A11Y
+========================= */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+:focus { outline: none; }
+:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--focus) 70%, white 30%);
+  outline-offset: 3px;
+}

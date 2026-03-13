@@ -1,0 +1,304 @@
+/* =========================
+   TRAINING / Cursos
+========================= */
+.training {
+  padding: clamp(3.5rem, 8vw, 6rem) 0;
+  background: var(--blue-600);
+  color: var(--neutro-50);
+}
+
+.training__inner {
+  width: min(100% - 2rem, var(--container));
+  margin-inline: auto;
+  display: grid;
+  gap: 1.75rem;
+}
+
+.training__header {
+  display: grid;
+  gap: 0.85rem;
+  max-width: 78ch;
+}
+
+.training__kicker {
+  margin: 0;
+  width: fit-content;
+  padding: 0.45rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: clamp(0.72rem, 1.2vw, 0.85rem);
+  color: color-mix(in srgb, var(--text) 78%, white 22%);
+}
+
+.training__title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: 0.2px;
+  font-size: clamp(1.7rem, 3.8vw, 2.55rem);
+}
+
+.training__lead {
+  margin: 0;
+  font-size: clamp(1rem, 2vw, 1.125rem);
+  line-height: 1.6;
+  color: var(--neutro-50);
+}
+
+/* Featured */
+.training__featured {
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius-1) + 8px);
+  background: var(--bg);
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+
+  display: grid;
+}
+
+.training__content {
+  padding: 1.25rem;
+  display: grid;
+  gap: 0.8rem;
+}
+
+.training__badge {
+  margin: 0;
+  width: fit-content;
+  padding: 0.4rem 0.7rem;
+  border-radius: 999px;
+  background: var(--blue-600);
+  border: 1px solid color-mix(in srgb, var(--yellow-300) 40%, white 60%);
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+}
+
+.training__course-title {
+  margin: 0;
+  font-size: clamp(1.2rem, 2.4vw, 1.55rem);
+  line-height: 1.2;
+  color: var(--blue-900);
+}
+
+.training__course-text {
+  margin: 0;
+  line-height: 1.6;
+  color: color-mix(in srgb, var(--text) 86%, white 14%);
+  font-size: 1rem;
+  max-width: 70ch;
+}
+
+/* checks */
+.training__checks {
+  margin: 0.25rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.training__check {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  font-weight: 800;
+  color: color-mix(in srgb, var(--text) 86%, white 14%);
+}
+
+.training__check i {
+  margin-top: 0.1rem;
+  color: var(--primary);
+  font-size: 1.15rem;
+}
+
+/* actions */
+.training__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.35rem;
+}
+
+.training__btn {
+  transition: all 0.2s ease-in;
+  color: var(--neutro-50);
+  padding: 0.7em 1.7em;
+  cursor: pointer;
+  font-size: 0.87rem;
+  border-radius: 0.5em;
+  background: var(--blue-600);
+  text-align: center;
+  border: 2px solid var(--blue-600);
+}
+
+.training__btn:hover {
+  color: var(--blue-600);
+  background: transparent;
+  border: 2px solid var(--blue-600);
+  box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.2);
+}
+
+/* Media side */
+.training__media {
+  margin: 0;
+  position: relative;
+  min-height: 260px;
+  background: var(--blue-900);
+}
+
+.training__img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* Bottom pills over image (no overlay like services) */
+.training__media-caption {
+  position: absolute;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.training__media-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+
+  padding: 0.45rem 0.65rem;
+  border-radius: 999px;
+
+  background: rgba(1, 37, 59, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  font-weight: 800;
+  font-size: 0.92rem;
+}
+
+.training__media-pill i {
+  color: var(--yellow-400);
+}
+
+/* Benefits micro section */
+.training__benefits {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.training__benefits-title {
+  margin: 0;
+  font-size: 1.05rem;
+  letter-spacing: 0.1px;
+}
+
+.training__chips {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.training__chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+
+  padding: 0.55rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+
+  font-weight: 800;
+  color: color-mix(in srgb, var(--text) 84%, white 16%);
+}
+
+.training__chip i {
+  color: var(--primary);
+}
+
+/* CTA block */
+.training__cta {
+  border-radius: calc(var(--radius-1) + 8px);
+  border: 1px solid var(--border);
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--blue-100) 40%, white 60%),
+    color-mix(in srgb, var(--bg) 92%, transparent)
+  );
+  padding: 1.1rem;
+
+  display: grid;
+  gap: 0.75rem;
+}
+
+.training__cta-title {
+  margin: 0;
+  font-weight: 900;
+  font-size: 1.05rem;
+}
+
+.training__cta-btn {
+  transition: all 0.2s ease-in;
+  color: var(--blue-900);
+  padding: 0.7em 1.7em;
+  cursor: pointer;
+  font-size: 0.87rem;
+  border-radius: 0.5em;
+  background: var(--yellow-500);
+  text-align: center;
+  border: 2px solid var(--yellow-500);
+}
+
+.training__cta-btn:hover {
+  color: var(--yellow-500);
+  background: transparent;
+  border: 2px solid var(--yellow-500);
+}
+
+@media (min-width: 768px) {
+  .training__btn {
+    width: auto;
+  }
+  .training__media {
+    height: 380px;
+  }
+
+  .training__cta-btn {
+    width: auto;
+    margin-left: auto;
+  }
+}
+
+/* Desktop layout: text left, image right */
+@media (min-width: 900px) {
+  .training__featured {
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: stretch;
+  }
+
+  .training__content {
+    padding: 1.6rem;
+  }
+
+  .training__media {
+    min-height: 100%;
+  }
+}

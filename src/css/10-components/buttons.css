@@ -1,0 +1,10 @@
+/* =========================
+   BUTTONS (base)
+========================= */
+/* From Uiverse.io by shah1345 */
+
+@media (min-width: 768px) {
+  .btn {
+    width: auto;
+  }
+}
